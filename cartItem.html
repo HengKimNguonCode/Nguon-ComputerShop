@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="./assets/css/bootstrap.css">
+    <link rel="stylesheet" href="./assets/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+</head>
+<body>
+    <!--Navbar-->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"><img src="./assets/pic/img/Logo.png" alt="" style="width: 40px;height: 35px;"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active" aria-current="page" href="./index.html">Home</a>
+        </li>
+        <li class="nav-item dropdown">
+          <a class="nav-link dropdown-toggle text-black" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+            Product
+          </a>
+          <ul class="dropdown-menu">
+            <li><a class="dropdown-item" href="./mouse.html">Mouse</a></li>
+            <li><a class="dropdown-item" href="./KeyBoard.html">KeyBoard</a></li>
+            <li><hr class="dropdown-divider"></li>
+            <li><a class="dropdown-item" href="./Monitor.html">Monitor</a></li>
+          </ul>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link text-black" href="./About.html">About</a>
+        </li>
+      </ul>
+      <form class="d-flex" role="search">
+        <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+        <button class="btn btn-outline-success" type="submit">Search</button>
+      </form>
+      <div class="cart-container">
+        <a class="ms-3 cart-icon" href="./cartItem.html"><i class="bi bi-cart"></i></a>
+        <span class="badge">0</span>
+      </div>
+    </div>
+  </div>
+</nav>
+<div class="container mt-5">
+  <div class="row g-4">
+    <div class="col-md-8">
+      <div class="card-custom p-3 shadow">
+        <div class="d-flex align-items-center justify-content-between border-bottom border-secondary py-3">
+          <div class="d-flex align-items-center gap-3">
+            <img src="./assets/pic/img/items/Key1.jpg" class="product-img">
+            <span class="highlight">Gravastar K1 Pro</span>
+          </div>
+          <span class="text-white">$199</span>
+          <div class="qty-box">
+            <button class="qty-btn class="text-white"">-</button>
+            <span class="text-white">1</span>
+            <button class="qty-btn class="text-white"">+</button>
+          </div>
+          <span class="text-white">$199</span>
+        </div>
+        <div class="d-flex align-items-center justify-content-between border-bottom border-secondary py-3">
+          <div class="d-flex align-items-center gap-3">
+            <img src="./assets/pic/img/items/M1.jpeg" class="product-img">
+            <span class="highlight">Logitech Superlight2</span>
+          </div>
+          <span class="text-white">$199</span>
+          <div class="qty-box">
+            <button class="qty-btn class="text-white"">-</button>
+            <span class="text-white">1</span>
+            <button class="qty-btn class="text-white"">+</button>
+          </div>
+          <span class="text-white">$199</span>
+        </div>
+        <div class="d-flex align-items-center justify-content-between py-3">
+          <div class="d-flex align-items-center gap-3">
+            <img src="./assets/pic/img/items/Mo1.jpg" class="product-img">
+            <span class="highlight">ROG Strix OLED 27'</span>
+          </div>
+          <span class="text-white">$599</span>
+          <div class="qty-box">
+            <button class="qty-btn text-white">-</button>
+            <span class="text-white">1</span>
+            <button class="qty-btn text-white">+</button>
+          </div>
+          <span class="text-white">$599</span>
+        </div>
+      </div>
+    </div>
+    <div class="col-md-4">
+      <div class="card-custom p-3 shadow">
+        <div class="d-flex gap-2 mb-3">
+          <input type="text" class="form-control text-cp" placeholder="Coupon code">
+          <button class="btn btn-main">Apply</button>
+        </div>
+        <div class="total-box p-3">
+          <div class="d-flex justify-content-between mb-2">
+            <span class="text-white">Subtotal</span>
+            <span class="text-white">$897</span>
+          </div>
+          <div class="d-flex justify-content-between total-price">
+            <span class="text-white">Total</span>
+            <span class="text-white">$897</span>
+          </div>
+        </div>
+        <button class="btn btn-main w-100 mt-3">
+          Checkout →
+        </button>
+      </div>
+    </div>
+  </div>
+</div>
+<footer>
+      <div class="footer-top mt-5">
+          <div class="container">
+              <div class="footer-day-time">
+                  <div class="row">
+                      <div class="col-md-8">
+                          <ul>
+                              <li>Opening Hours: Mon - Friday: 8AM - 5PM</li>
+                              <li>Saturday and Sunday: 8:00 AM - 12:00 PM</li>
+                          </ul>
+                      </div>
+                      <div class="col-lg-4">
+                          <div class="phone-no">
+                              <a href="tel:+12 34 56 78 90"><i class="bi bi-telephone"></i>Call +855 34 56 78 90</a>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+              <div class="row">
+                  <div class="col-lg-4">
+                      
+                      <h4>About us</h4>
+                      <p>Lorem Ipsum ist einfach Dummy-Text der Druck- und Satzindustrie. Lorem Ipsum war der Standard der Branche Lorem Ipsum ist einfach Dummy-Text der Druck- und Satzindustrie. Lorem Ipsum war der Standard der Branche  </p>
+
+                  </div>
+
+                  <div class="col-md-4">
+                      <h4>Information</h4>
+                      <ul class="address1">
+                          <li><i class="fa fa-map-marker"></i>Lorem Ipsum 132 xyz Lorem Ipsum</li>
+                          <li><i class="fa fa-envelope"></i><a href="mailto:#">info@test.com</a></li>
+                          <li><i class="fa fa-mobile" aria-hidden="true"></i> <a href="tel:12 34 56 78 90">12 34 56 78 90</a></li>
+                      </ul>
+                  </div>
+
+                  <div class="col-md-4">
+                      <h4>Follow us</h4>
+                      <ul class="social-icon">
+                          <li><a href="#"><i class="fa fa-facebook" aria-hidden="true"></i></a></li>
+                          <li><a href="#"><i class="fa fa-instagram" aria-hidden="true"></i></a></li>
+                          <li><a href="#"><i class="fa fa-twitter" aria-hidden="true"></i></a></li>
+                      </ul>
+                  </div>
+
+              </div>
+          </div>
+      </div>
+      <div class="footer-bottom">
+          <div class="container">
+              <div class="row">
+                  <div>
+                      <p class="copyright text-uppercase text-center">Copyright © 2026</p>
+                  </div>
+              </div>
+          </div>
+      </div>
+  </footer>
+</body>
+</html>
